@@ -47,6 +47,7 @@ Build strong problem-solving skills and develop a solid understanding of Data St
 | [0049-group-anagrams](https://github.com/KavithaSaraswathi/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
 | [0053-maximum-subarray](https://github.com/KavithaSaraswathi/LeetCode-Solutions/tree/main/0053-maximum-subarray/) | Medium |
 | [0121-best-time-to-buy-and-sell-stock](https://github.com/KavithaSaraswathi/LeetCode-Solutions/tree/main/0121-best-time-to-buy-and-sell-stock/) | Easy |
+| [0169-majority-element](https://github.com/KavithaSaraswathi/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
 | [0209-minimum-size-subarray-sum](https://github.com/KavithaSaraswathi/LeetCode-Solutions/tree/main/0209-minimum-size-subarray-sum/) | Medium |
 | [0217-contains-duplicate](https://github.com/KavithaSaraswathi/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0238-product-of-array-except-self](https://github.com/KavithaSaraswathi/LeetCode-Solutions/tree/main/0238-product-of-array-except-self/) | Medium |
@@ -60,6 +61,7 @@ Build strong problem-solving skills and develop a solid understanding of Data St
 | [0001-two-sum](https://github.com/KavithaSaraswathi/LeetCode-Solutions/tree/main/0001-two-sum/) | Easy |
 | [0003-longest-substring-without-repeating-characters](https://github.com/KavithaSaraswathi/LeetCode-Solutions/tree/main/0003-longest-substring-without-repeating-characters/) | Medium |
 | [0049-group-anagrams](https://github.com/KavithaSaraswathi/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
+| [0169-majority-element](https://github.com/KavithaSaraswathi/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/KavithaSaraswathi/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/KavithaSaraswathi/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
 | [0560-subarray-sum-equals-k](https://github.com/KavithaSaraswathi/LeetCode-Solutions/tree/main/0560-subarray-sum-equals-k/) | Medium |
@@ -81,6 +83,7 @@ Build strong problem-solving skills and develop a solid understanding of Data St
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0049-group-anagrams](https://github.com/KavithaSaraswathi/LeetCode-Solutions/tree/main/0049-group-anagrams/) | Medium |
+| [0169-majority-element](https://github.com/KavithaSaraswathi/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
 | [0217-contains-duplicate](https://github.com/KavithaSaraswathi/LeetCode-Solutions/tree/main/0217-contains-duplicate/) | Easy |
 | [0242-valid-anagram](https://github.com/KavithaSaraswathi/LeetCode-Solutions/tree/main/0242-valid-anagram/) | Easy |
 ## Dynamic Programming
@@ -92,6 +95,7 @@ Build strong problem-solving skills and develop a solid understanding of Data St
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0053-maximum-subarray](https://github.com/KavithaSaraswathi/LeetCode-Solutions/tree/main/0053-maximum-subarray/) | Medium |
+| [0169-majority-element](https://github.com/KavithaSaraswathi/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
 ## Prefix Sum
 | Problem Name | Difficulty |
 | ------- | ------- |
@@ -117,4 +121,12 @@ Build strong problem-solving skills and develop a solid understanding of Data St
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0020-valid-parentheses](https://github.com/KavithaSaraswathi/LeetCode-Solutions/tree/main/0020-valid-parentheses/) | Easy |
+## Counting
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/KavithaSaraswathi/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
+## Boyer–Moore Majority Vote Algorithm
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [0169-majority-element](https://github.com/KavithaSaraswathi/LeetCode-Solutions/tree/main/0169-majority-element/) | Easy |
 <!---LeetCode Topics End-->
